@@ -1,0 +1,14 @@
+# Componentes UI reutilizables.
+# Sugerencias por pantalla (Documento Maestro v6.0, sección 3):
+#
+#   FacultyCard.tsx          — Card del Dashboard (Pantalla 1)
+#   SpecialtyCard.tsx        — Card con código #BM-001 (Pantalla 2)
+#   CourseList.tsx           — Lista con mastery level (Pantalla 3)
+#   CourseDetail.tsx         — Módulos + perfil del tutor (Pantalla 4)
+#   LessonViewer.tsx         — Streaming + sidebar tutor (Pantalla 5)
+#   Workspace.tsx            — Monaco Editor + radar (Pantalla 6)
+#
+#   GraphCanvas.tsx          — React Flow del grafo del usuario
+#   MasteryRadar.tsx         — Gráfico de radar 4 dimensiones
+#   TutorSidebar.tsx         — Meta-Commentary + Suggested Focus
+#   HintButton.tsx           — Pistas progresivas con costo XP
